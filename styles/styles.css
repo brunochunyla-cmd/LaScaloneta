@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: 'roboto', sans-serif;
+}
+
+body {
+    background-color: #a0c0d4;
+}
+h1,h2,h3{
+    font-family: 'opensans', sans-serif;
+}
+
+/* ====HEADER==== */
+header {
+    background-color: #31343e;
+    color: #a0c0d4;
+}
+
+header nav div {
+    background-color: #7192ba;
+    margin-top: 0;
+}
+
+header nav div a img {
+    max-width: 50px;
+    max-height: 50px;
+}
+
+/* ====MAIN==== */
+#historia {
+    display: grid;
+    grid-template-columns: 1fr;
+    text-align: center;
+}
+
+.histo-card {
+    background-color: #7192ba;
+    margin: 20px;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+#jugadores {
+    display: grid;
+    grid-template-columns: 1fr;
+    text-align: center;
+    align-items: center;
+}
+
+#jugadores article {
+    background-color: #7192ba;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+#jugadores article img {
+    max-width: 270px;
+    max-height: 330px;
+}
+
+#titulos {
+    display: grid;
+    grid-template-columns: 1fr;
+    text-align: center;
+    background-color: #31343e;
+    color: #a0c0d4;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+#titulos ul {
+    display: grid;
+    list-style: none;
+    grid-template-columns: 1fr 1fr;
+    color: #dfd331;
+    padding: 5px;
+
+}
+
+#galeria {
+    display: grid;
+    grid-template-columns: 1fr;
+    text-align: center;
+    align-items: center;
+}
+
+#galeria article {
+    background-color: #7192ba;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 8px;
+}
+
+#galeria article img {
+    max-width: 500px;
+    max-width: 400px;
+}
+
+aside {
+    display: grid;
+    grid-template-columns: 1fr;
+    text-align: center;
+    background-color: #31343e;
+    color: #a0c0d4;
+    margin: 20px;
+    border-radius: 8px;
+}
+/* ====FOOTER==== */
+footer{
+    display: grid;
+    grid-template-columns: 1fr;
+    text-align: center;
+    background-color: #31343e;
+    color: #dfd331;
+    padding: 15px;
+    margin: 20px;
+    border-radius: 8px;
+}
+address{
+    display: flex;
+    justify-content: space-around;
+}
